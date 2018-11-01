@@ -2,7 +2,7 @@
 - [<font size='5' color='BLUE'>![システム開発]()システム開発(Trello)</font>]()
 
 # 調査結果
-- [調査結果]()
+- [調査結果](https://github.com/KURITA1018/mikugaWiki/wiki/%E8%AA%BF%E6%9F%BB%E7%B5%90%E6%9E%9C)
 - [リンク集]()
 - [リポジトリについて]()
 
