@@ -1,1 +1,1 @@
-a
+[Home](https://github.com/KURITA1018/mikugaWiki)
